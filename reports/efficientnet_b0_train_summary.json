@@ -1,0 +1,11 @@
+{
+  "arch": "efficientnet_b0",
+  "checkpoint": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\models\\efficientnet_b0_best.pt",
+  "plot": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\outputs\\plots\\efficientnet_b0_training_curves.png",
+  "best_epoch": 3,
+  "best_val_f1": 0.9705,
+  "best_val_loss": 0.0909,
+  "training_time_sec": 1077.24,
+  "total_params": 4010110,
+  "epochs_completed": 3
+}

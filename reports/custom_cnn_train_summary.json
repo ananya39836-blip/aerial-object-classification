@@ -1,0 +1,11 @@
+{
+  "arch": "custom_cnn",
+  "checkpoint": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\models\\custom_cnn_best.pt",
+  "plot": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\outputs\\plots\\custom_cnn_training_curves.png",
+  "best_epoch": 10,
+  "best_val_f1": 0.8099,
+  "best_val_loss": 0.4222,
+  "training_time_sec": 3000.44,
+  "total_params": 422306,
+  "epochs_completed": 12
+}

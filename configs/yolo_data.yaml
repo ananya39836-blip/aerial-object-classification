@@ -1,0 +1,9 @@
+path: C:/Users/HP/.gemini/antigravity/scratch/aerial-object-classification/data/object_detection_Dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names:
+  0: Bird
+  1: Drone

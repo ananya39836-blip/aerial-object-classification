@@ -1,0 +1,58 @@
+{
+  "arch": "mobilenet_v2",
+  "checkpoint": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\models\\mobilenet_v2_best.pt",
+  "class_names": [
+    "bird",
+    "drone"
+  ],
+  "normalize_mode": "imagenet",
+  "total_params": 2226434,
+  "training_time_sec": 1163.21,
+  "best_epoch": 4,
+  "best_val_f1": 0.9706,
+  "test_accuracy": 0.9814,
+  "test_precision_macro": 0.9824,
+  "test_recall_macro": 0.9799,
+  "test_f1_macro": 0.9811,
+  "inference_time_total_sec": 13.209,
+  "inference_ms_per_image": 61.44,
+  "confusion_matrix": [
+    [
+      120,
+      1
+    ],
+    [
+      3,
+      91
+    ]
+  ],
+  "confusion_matrix_plot": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\outputs\\plots\\mobilenet_v2_confusion_matrix.png",
+  "classification_report": {
+    "bird": {
+      "precision": 0.975609756097561,
+      "recall": 0.9917355371900827,
+      "f1-score": 0.9836065573770492,
+      "support": 121.0
+    },
+    "drone": {
+      "precision": 0.9891304347826086,
+      "recall": 0.9680851063829787,
+      "f1-score": 0.978494623655914,
+      "support": 94.0
+    },
+    "accuracy": 0.9813953488372092,
+    "macro avg": {
+      "precision": 0.9823700954400848,
+      "recall": 0.9799103217865307,
+      "f1-score": 0.9810505905164816,
+      "support": 215.0
+    },
+    "weighted avg": {
+      "precision": 0.981521122592419,
+      "recall": 0.9813953488372092,
+      "f1-score": 0.981371572401297,
+      "support": 215.0
+    }
+  },
+  "classification_report_text": "              precision    recall  f1-score   support\n\n        bird     0.9756    0.9917    0.9836       121\n       drone     0.9891    0.9681    0.9785        94\n\n    accuracy                         0.9814       215\n   macro avg     0.9824    0.9799    0.9811       215\nweighted avg     0.9815    0.9814    0.9814       215\n"
+}

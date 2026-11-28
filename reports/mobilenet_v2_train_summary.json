@@ -1,0 +1,11 @@
+{
+  "arch": "mobilenet_v2",
+  "checkpoint": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\models\\mobilenet_v2_best.pt",
+  "plot": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\outputs\\plots\\mobilenet_v2_training_curves.png",
+  "best_epoch": 4,
+  "best_val_f1": 0.9706,
+  "best_val_loss": 0.0705,
+  "training_time_sec": 1163.21,
+  "total_params": 2226434,
+  "epochs_completed": 4
+}
