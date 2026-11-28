@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+data/
+outputs/yolo_runs/
+*.log
+.DS_Store

@@ -1,0 +1,114 @@
+{
+  "classification_dataset": {
+    "counts": {
+      "train": {
+        "bird": 1414,
+        "drone": 1248
+      },
+      "valid": {
+        "bird": 217,
+        "drone": 225
+      },
+      "test": {
+        "bird": 121,
+        "drone": 94
+      }
+    },
+    "totals_by_split": {
+      "train": 2662,
+      "valid": 442,
+      "test": 215
+    },
+    "totals_by_class": {
+      "bird": 1752,
+      "drone": 1567,
+      "all": 3319
+    },
+    "class_balance_pct": {
+      "bird": 52.79,
+      "drone": 47.21
+    },
+    "image_modes": {
+      "RGB": 3319
+    },
+    "width_stats": {
+      "min": 416,
+      "median": 416,
+      "mean": 416.0,
+      "max": 416
+    },
+    "height_stats": {
+      "min": 416,
+      "median": 416,
+      "mean": 416.0,
+      "max": 416
+    },
+    "corrupt_files": [],
+    "sample_paths": {
+      "bird": [
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\classification_dataset\\train\\bird\\000596bc75926abe_jpg.rf.49cf79ededcab42c160f599b1104f421.jpg",
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\classification_dataset\\train\\bird\\000596bc75926abe_jpg.rf.dd331440f1cc9338d6c4ff82cd7200d6.jpg",
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\classification_dataset\\train\\bird\\000712bbe0a4844f_jpg.rf.39ceec229b870fda18f3d8fb1f09af87.jpg",
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\classification_dataset\\train\\bird\\000712bbe0a4844f_jpg.rf.8e869da274a69f828a31be97b34d8a32.jpg"
+      ],
+      "drone": [
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\classification_dataset\\train\\drone\\foto00117_png.rf.3fa4f4dbcfefb2e1eb9091247853f528.jpg",
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\classification_dataset\\train\\drone\\foto00117_png.rf.f5e1d1a0734d247c460138e6b920e9ef.jpg",
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\classification_dataset\\train\\drone\\foto00204_png.rf.092f4af62cef89fecc4f17dfd8353f6e.jpg",
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\classification_dataset\\train\\drone\\foto00204_png.rf.c267ebe9c3475c52aa8daa9c8c6ab52a.jpg"
+      ]
+    }
+  },
+  "object_detection_dataset": {
+    "splits": {
+      "train": {
+        "num_images": 2728,
+        "num_labels": 2728,
+        "boxes_by_class": {
+          "Bird": 2566,
+          "drone": 1357
+        },
+        "empty_label_files": 66,
+        "invalid_boxes": 0
+      },
+      "valid": {
+        "num_images": 448,
+        "num_labels": 448,
+        "boxes_by_class": {
+          "Bird": 414,
+          "drone": 249
+        },
+        "empty_label_files": 6,
+        "invalid_boxes": 0
+      },
+      "test": {
+        "num_images": 224,
+        "num_labels": 224,
+        "boxes_by_class": {
+          "Bird": 177,
+          "drone": 96
+        },
+        "empty_label_files": 9,
+        "invalid_boxes": 0
+      }
+    },
+    "sample_annotated": [
+      [
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\object_detection_Dataset\\valid\\images\\000b4796f7fb05df_jpg.rf.424af2aea307cff3f4ecfc227b17493e.jpg",
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\object_detection_Dataset\\valid\\labels\\000b4796f7fb05df_jpg.rf.424af2aea307cff3f4ecfc227b17493e.txt"
+      ],
+      [
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\object_detection_Dataset\\valid\\images\\001efa9e9adb51ed_jpg.rf.49044b2928813467b4b523de6e374592.jpg",
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\object_detection_Dataset\\valid\\labels\\001efa9e9adb51ed_jpg.rf.49044b2928813467b4b523de6e374592.txt"
+      ],
+      [
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\object_detection_Dataset\\valid\\images\\002e5a8b293ba55a_jpg.rf.5ba62ed8edc692be4f09e09b093f2200.jpg",
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\object_detection_Dataset\\valid\\labels\\002e5a8b293ba55a_jpg.rf.5ba62ed8edc692be4f09e09b093f2200.txt"
+      ],
+      [
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\object_detection_Dataset\\valid\\images\\003fc1e9d6110dcc_jpg.rf.1a175dcb19e1247f91035c3401260557.jpg",
+        "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\aerial-object-classification\\data\\object_detection_Dataset\\valid\\labels\\003fc1e9d6110dcc_jpg.rf.1a175dcb19e1247f91035c3401260557.txt"
+      ]
+    ]
+  }
+}
